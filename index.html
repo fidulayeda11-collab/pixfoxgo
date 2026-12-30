@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PIXFOX · Игры из видео</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:white;background:#060c27;font:16px/1.4 "Segoe UI",Arial,sans-serif;min-height:100svh;display:grid;place-items:center}
+body{--space:linear-gradient(135deg,#102965,#060c27);background:#020c38}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--space) center/100% 100% no-repeat}
+@media(min-aspect-ratio:2/1){body::before{background-size:cover;background-position:center 40%}}
+main{filter:drop-shadow(0 8px 20px #00113755)}
+article:nth-child(2) .icon{background-position:100% 0}
+article:nth-child(3) .icon{background-position:0 100%}
+article:nth-child(4) .icon{background-position:100% 100%}
+main{width:min(700px,92vw);padding:36px 0 6vh}
+header,article,button,a{display:flex;align-items:center}
+header{gap:20px;margin-bottom:28px}
+h1{font:900 clamp(1.45rem,5vw,2.1rem)/1.12 "Arial Black",Arial,sans-serif;margin:0 0 7px;letter-spacing:.015em}
+small{font-size:.94rem;color:#fff}
+.avatar{width:116px;border-radius:50%;border:3px solid #65edff;box-shadow:0 0 26px #00ceff61;background:linear-gradient(145deg,#293bbb,#130d40)}
+article{position:relative;background:linear-gradient(105deg,#081c41,#060f2b);border:1px solid #3789bd;box-shadow:0 7px #070921,0 12px 26px #01051966;border-radius:17px;margin-bottom:22px;transition:.18s}
+article:hover,article:focus-within{border-color:#6bf4ff;transform:translateY(-2px)}
+a{flex:1;padding:15px;color:inherit;text-decoration:none;text-align:center;gap:8px}
+a span{flex:1;padding-right:24px}strong{font:800 1.36rem/1.3 "Trebuchet MS",Arial,sans-serif;display:block;margin-bottom:3px}
+a small{color:#d4e4ff}
+.icon{width:68px;height:68px;border-radius:13px;background:var(--icons,linear-gradient(#1b5b95,#191349)) 0 0/201% 201% no-repeat;flex:none}
+
+button{color:#d3d8ff;cursor:pointer;background:none;justify-content:center;border:none;border-radius:50%;width:44px;height:44px;margin-right:8px}
+button:hover{background:#ffffff19}
+
+dialog{background:#100e29;color:white;border:1px solid #6b67a5;border-radius:18px;width:min(380px,92vw);padding:22px}dialog::backdrop{background:#02051bc9}
+dialog button{width:100%;border-radius:10px;background:#4235a4;font:bold 1rem Arial;margin-top:12px}
+input{width:100%;padding:12px;border-radius:8px;border:0;margin:16px 0 4px;font-size:16px}
+@media(max-width:550px){.avatar{width:88px}header{gap:13px;margin-bottom:26px}.icon{width:52px;height:52px}a{padding:12px 0 12px 10px}a span{padding:0}strong{font-size:1.07rem}small{font-size:.86rem}button{margin:0}main{padding-bottom:18vh}}
+@media(min-width:901px){main{width:min(660px,48vw)}header{justify-content:center;text-shadow:0 2px 9px #000}}
+@media(max-width:900px),(max-aspect-ratio:6/5){
+body{position:relative;isolation:isolate;background:radial-gradient(ellipse at 50% 20%,#112567,#020c38 68%)}
+body::before{position:absolute;inset:auto 0 0;height:56.28vw;mask-image:linear-gradient(transparent,#000 10%)}
+body::after{content:"";position:absolute;inset:0 0 auto;height:38vw;z-index:-1;background:var(--space) center top/210% auto no-repeat;mask-image:linear-gradient(#000,transparent)}
+main{width:min(580px,92vw);padding:clamp(22px,6svh,60px) 0 55vw}
+header{justify-content:center;text-shadow:0 2px 9px #000}
+article:last-child{margin-bottom:0}
+}
+@media(max-width:550px) and (max-height:760px){main{padding-top:18px}article{margin-bottom:15px}header{margin-bottom:18px}}
+section article:last-child{
+ background:linear-gradient(112deg,transparent 28%,#fff7b77a 41%,transparent 55%),linear-gradient(175deg,#fff097,#ffd041 51%,#ffb118);
+ border-color:#fff1a3;box-shadow:inset 0 2px 0 #fff8cc,0 6px #b4610e,0 9px 26px #ffae2338}
+article:last-child :is(a,button){color:#311803}
+article:last-child small{color:#523006;font-weight:600}
+article:last-child button:hover{background:#62290020}
+article:last-child:is(:hover,:focus-within){filter:brightness(1.07)}
+.hint{margin:22px auto 0;padding:8px 14px;width:fit-content;max-width:100%;box-sizing:border-box;text-align:center;color:#eef6ff;font:500 1rem/1.45 "Segoe UI",Arial,sans-serif;background:#061332e8;border-radius:12px;text-wrap:balance}
+</style>
+
+<main>
+<header>
+<img alt="" class="avatar" width="116" style="aspect-ratio:1">
+<div><h1>PIXFOX</h1><small>Игры из видео</small></div></header>
+<section></section>
+<p class="hint">Если картинки не загружаются, <strong style="display:inline;font:inherit;font-weight:700;color:#94efff">включите VPN</strong> и обновите страницу.</p>
+
+</main>
+<dialog><strong></strong><input readonly aria-label="Ссылка"><button id="copy">Скопировать ссылку</button><button onclick="this.parentNode.close()">Закрыть</button></dialog>
+<script>
+const links=[
+['Chicken Subway','Интерактивная игра','https://lknt.pro/f5a3abb1'],
+['Lucky Jet','Игра с джетпаком','https://lkdl.cc/725ff6'],
+['Dog House','Игра с собаками','https://lknt.pro/b29506'],
+['Регистрация','Создать аккаунт','https://lkdl.cc/330b98ee']
+];
+const modal=document.querySelector('dialog'),field=document.querySelector('input'),copy=document.querySelector('#copy');
+for(const [title,subtitle,url] of links){
+const row=document.createElement('article');
+row.innerHTML='<a target="_blank" rel="noopener sponsored"><i class="icon" aria-hidden="true"></i><span><strong></strong><small></small></span></a><button><svg width="24" height="24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></svg></button>';
+row.firstChild.href=url;row.querySelector('strong').textContent=title;row.querySelector('small').textContent=subtitle;
+row.lastChild.ariaLabel='Поделиться — '+title;
+row.lastChild.onclick=()=>{modal.firstChild.textContent=title;field.value=url;copy.textContent='Скопировать ссылку';modal.showModal()};
+document.querySelector('section').append(row)}
+copy.onclick=async()=>{try{await navigator.clipboard.writeText(field.value);copy.textContent='Скопировано ✓'}catch{field.select();copy.textContent='Выделено для копирования'}};
+
+const parts={avatar:[],icons:[],space:[]},counts={"icons":4,"avatar":3,"space":16};
+function loadPart(key,i,attempt=0){
+ return new Promise((ok,fail)=>{
+ const el=document.createElement('script');
+ const done=success=>{clearTimeout(timer);el.onload=el.onerror=null;el.remove();
+ if(success&&parts[key][i])ok();
+ else if(attempt<2)setTimeout(()=>ok(loadPart(key,i,attempt+1)),350*(attempt+1));
+ else fail(new Error(key+' '+i));};
+ const timer=setTimeout(()=>done(false),6500);
+ el.src=key+'-'+i+'.js'+(attempt?'?retry='+attempt:'');
+ el.onload=()=>done(true);el.onerror=()=>done(false);document.head.append(el);
+ });
+}
+async function renderAsset(key){
+ await Promise.all(Array.from({length:counts[key]},(_,i)=>loadPart(key,i)));
+ const data='data:image/jpeg;base64,'+parts[key].join('');
+ if(key==='avatar')document.querySelector('.avatar').src=data;
+ else document.body.style.setProperty('--'+key,'url("'+data+'")');
+}
+for(const key of ['icons','avatar','space'])renderAsset(key).catch(()=>window.addEventListener('online',()=>renderAsset(key),{once:true}));
+</script></html>
+
